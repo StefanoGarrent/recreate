@@ -1,13 +1,381 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  </head>
-  <body>
-    <h1>Hello, world!</h1>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Elemen HTML</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>📚 Belajar Elemen HTML</h1>
+        <p>Panduan lengkap untuk memahami elemen-elemen dasar HTML</p>
+        <a href="contoh-website.html" class="btn-contoh" target="_blank">🌐 Contoh Website</a>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#heading">Heading</a>
+        <a href="#paragraph">Paragraf</a>
+        <a href="#link">Link</a>
+        <a href="#list">List</a>
+        <a href="#image">Gambar</a>
+        <a href="#table">Tabel</a>
+        <a href="#form">Form</a>
+        <a href="#semantic">Semantic</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Heading Section -->
+        <section id="heading" class="card">
+            <h2>1. Elemen Heading</h2>
+            <p>Heading digunakan untuk membuat judul. HTML memiliki 6 level heading dari <code>&lt;h1&gt;</code> hingga <code>&lt;h6&gt;</code>.</p>
+            
+            <div class="example">
+                <h3>Contoh:</h3>
+                <div class="code-block">
+                    <pre>&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;h2&gt;Heading 2&lt;/h2&gt;
+&lt;h3&gt;Heading 3&lt;/h3&gt;
+&lt;h4&gt;Heading 4&lt;/h4&gt;
+&lt;h5&gt;Heading 5&lt;/h5&gt;
+&lt;h6&gt;Heading 6&lt;/h6&gt;</pre>
+                </div>
+                <h3>Hasil:</h3>
+                <div class="result">
+                    <h1 style="font-size: 2em;">Heading 1</h1>
+                    <h2 style="font-size: 1.5em;">Heading 2</h2>
+                    <h3 style="font-size: 1.17em;">Heading 3</h3>
+                    <h4 style="font-size: 1em;">Heading 4</h4>
+                    <h5 style="font-size: 0.83em;">Heading 5</h5>
+                    <h6 style="font-size: 0.67em;">Heading 6</h6>
+                </div>
+            </div>
+        </section>
+
+        <!-- Paragraph Section -->
+        <section id="paragraph" class="card">
+            <h2>2. Elemen Paragraf & Teks</h2>
+            <p>Elemen untuk menampilkan dan memformat teks.</p>
+            
+            <div class="example">
+                <h3>Contoh:</h3>
+                <div class="code-block">
+                    <pre>&lt;p&gt;Ini adalah paragraf.&lt;/p&gt;
+&lt;strong&gt;Teks tebal&lt;/strong&gt;
+&lt;em&gt;Teks miring&lt;/em&gt;
+&lt;u&gt;Teks bergaris bawah&lt;/u&gt;
+&lt;mark&gt;Teks ditandai&lt;/mark&gt;
+&lt;small&gt;Teks kecil&lt;/small&gt;
+&lt;del&gt;Teks dicoret&lt;/del&gt;
+&lt;br&gt; untuk baris baru</pre>
+                </div>
+                <h3>Hasil:</h3>
+                <div class="result">
+                    <p>Ini adalah paragraf.</p>
+                    <p><strong>Teks tebal</strong></p>
+                    <p><em>Teks miring</em></p>
+                    <p><u>Teks bergaris bawah</u></p>
+                    <p><mark>Teks ditandai</mark></p>
+                    <p><small>Teks kecil</small></p>
+                    <p><del>Teks dicoret</del></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Link Section -->
+        <section id="link" class="card">
+            <h2>3. Elemen Link</h2>
+            <p>Elemen <code>&lt;a&gt;</code> digunakan untuk membuat hyperlink ke halaman lain.</p>
+            
+            <div class="example">
+                <h3>Contoh:</h3>
+                <div class="code-block">
+                    <pre>&lt;a href="https://www.google.com"&gt;Kunjungi Google&lt;/a&gt;
+
+&lt;!-- Buka di tab baru --&gt;
+&lt;a href="https://www.google.com" target="_blank"&gt;
+    Buka di Tab Baru
+&lt;/a&gt;
+
+&lt;!-- Link ke email --&gt;
+&lt;a href="mailto:email@contoh.com"&gt;Kirim Email&lt;/a&gt;</pre>
+                </div>
+                <h3>Hasil:</h3>
+                <div class="result">
+                    <p><a href="https://www.google.com" target="_blank">Kunjungi Google</a></p>
+                    <p><a href="mailto:email@contoh.com">Kirim Email</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- List Section -->
+        <section id="list" class="card">
+            <h2>4. Elemen List</h2>
+            <p>HTML menyediakan tiga jenis list: ordered list, unordered list, dan description list.</p>
+            
+            <div class="example">
+                <h3>Contoh:</h3>
+                <div class="code-block">
+                    <pre>&lt;!-- Unordered List --&gt;
+&lt;ul&gt;
+    &lt;li&gt;Item pertama&lt;/li&gt;
+    &lt;li&gt;Item kedua&lt;/li&gt;
+    &lt;li&gt;Item ketiga&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;!-- Ordered List --&gt;
+&lt;ol&gt;
+    &lt;li&gt;Langkah satu&lt;/li&gt;
+    &lt;li&gt;Langkah dua&lt;/li&gt;
+    &lt;li&gt;Langkah tiga&lt;/li&gt;
+&lt;/ol&gt;</pre>
+                </div>
+                <h3>Hasil:</h3>
+                <div class="result">
+                    <p><strong>Unordered List:</strong></p>
+                    <ul>
+                        <li>Item pertama</li>
+                        <li>Item kedua</li>
+                        <li>Item ketiga</li>
+                    </ul>
+                    <p><strong>Ordered List:</strong></p>
+                    <ol>
+                        <li>Langkah satu</li>
+                        <li>Langkah dua</li>
+                        <li>Langkah tiga</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Image Section -->
+        <section id="image" class="card">
+            <h2>5. Elemen Gambar</h2>
+            <p>Elemen <code>&lt;img&gt;</code> digunakan untuk menampilkan gambar.</p>
+            
+            <div class="example">
+                <h3>Contoh:</h3>
+                <div class="code-block">
+                    <pre>&lt;img src="gambar.jpg" alt="Deskripsi gambar"&gt;
+
+&lt;!-- Dengan ukuran --&gt;
+&lt;img src="gambar.jpg" alt="Deskripsi" width="300" height="200"&gt;
+
+&lt;!-- Gambar dengan figure --&gt;
+&lt;figure&gt;
+    &lt;img src="gambar.jpg" alt="Deskripsi"&gt;
+    &lt;figcaption&gt;Keterangan gambar&lt;/figcaption&gt;
+&lt;/figure&gt;</pre>
+                </div>
+                <h3>Hasil:</h3>
+                <div class="result">
+                    <figure>
+                        <img src="https://via.placeholder.com/300x150/4CAF50/white?text=Contoh+Gambar" alt="Contoh gambar placeholder">
+                        <figcaption>Keterangan gambar</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Table Section -->
+        <section id="table" class="card">
+            <h2>6. Elemen Tabel</h2>
+            <p>Tabel digunakan untuk menampilkan data dalam format baris dan kolom.</p>
+            
+            <div class="example">
+                <h3>Contoh:</h3>
+                <div class="code-block">
+                    <pre>&lt;table&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Nama&lt;/th&gt;
+            &lt;th&gt;Umur&lt;/th&gt;
+            &lt;th&gt;Kota&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Budi&lt;/td&gt;
+            &lt;td&gt;25&lt;/td&gt;
+            &lt;td&gt;Jakarta&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Ani&lt;/td&gt;
+            &lt;td&gt;22&lt;/td&gt;
+            &lt;td&gt;Bandung&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;</pre>
+                </div>
+                <h3>Hasil:</h3>
+                <div class="result">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nama</th>
+                                <th>Umur</th>
+                                <th>Kota</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Budi</td>
+                                <td>25</td>
+                                <td>Jakarta</td>
+                            </tr>
+                            <tr>
+                                <td>Ani</td>
+                                <td>22</td>
+                                <td>Bandung</td>
+                            </tr>
+                            <tr>
+                                <td>Citra</td>
+                                <td>28</td>
+                                <td>Surabaya</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Form Section -->
+        <section id="form" class="card">
+            <h2>7. Elemen Form</h2>
+            <p>Form digunakan untuk mengumpulkan input dari pengguna.</p>
+            
+            <div class="example">
+                <h3>Contoh:</h3>
+                <div class="code-block">
+                    <pre>&lt;form&gt;
+    &lt;label for="nama"&gt;Nama:&lt;/label&gt;
+    &lt;input type="text" id="nama" name="nama"&gt;
+
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email"&gt;
+
+    &lt;label for="password"&gt;Password:&lt;/label&gt;
+    &lt;input type="password" id="password"&gt;
+
+    &lt;label for="pesan"&gt;Pesan:&lt;/label&gt;
+    &lt;textarea id="pesan"&gt;&lt;/textarea&gt;
+
+    &lt;label&gt;Pilihan:&lt;/label&gt;
+    &lt;select&gt;
+        &lt;option&gt;Opsi 1&lt;/option&gt;
+        &lt;option&gt;Opsi 2&lt;/option&gt;
+    &lt;/select&gt;
+
+    &lt;button type="submit"&gt;Kirim&lt;/button&gt;
+&lt;/form&gt;</pre>
+                </div>
+                <h3>Hasil:</h3>
+                <div class="result">
+                    <form onsubmit="return false;">
+                        <div class="form-group">
+                            <label for="nama">Nama:</label>
+                            <input type="text" id="nama" name="nama" placeholder="Masukkan nama">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" placeholder="Masukkan email">
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password:</label>
+                            <input type="password" id="password" placeholder="Masukkan password">
+                        </div>
+                        <div class="form-group">
+                            <label for="pesan">Pesan:</label>
+                            <textarea id="pesan" placeholder="Tulis pesan Anda"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Jenis Kelamin:</label>
+                            <input type="radio" name="gender" id="pria"> <label for="pria">Pria</label>
+                            <input type="radio" name="gender" id="wanita"> <label for="wanita">Wanita</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="checkbox" id="setuju"> <label for="setuju">Saya setuju dengan syarat dan ketentuan</label>
+                        </div>
+                        <div class="form-group">
+                            <label for="kota">Pilih Kota:</label>
+                            <select id="kota">
+                                <option>Jakarta</option>
+                                <option>Bandung</option>
+                                <option>Surabaya</option>
+                            </select>
+                        </div>
+                        <button type="submit">Kirim</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Semantic Section -->
+        <section id="semantic" class="card">
+            <h2>8. Elemen Semantic</h2>
+            <p>Elemen semantic memberikan makna pada struktur halaman web.</p>
+            
+            <div class="example">
+                <h3>Contoh:</h3>
+                <div class="code-block">
+                    <pre>&lt;header&gt;Header halaman&lt;/header&gt;
+&lt;nav&gt;Menu navigasi&lt;/nav&gt;
+&lt;main&gt;Konten utama&lt;/main&gt;
+&lt;section&gt;Bagian konten&lt;/section&gt;
+&lt;article&gt;Artikel mandiri&lt;/article&gt;
+&lt;aside&gt;Konten sampingan&lt;/aside&gt;
+&lt;footer&gt;Footer halaman&lt;/footer&gt;</pre>
+                </div>
+                <h3>Struktur Halaman:</h3>
+                <div class="result semantic-demo">
+                    <div class="demo-header">header</div>
+                    <div class="demo-nav">nav</div>
+                    <div class="demo-content">
+                        <div class="demo-main">
+                            <div class="demo-section">section</div>
+                            <div class="demo-article">article</div>
+                        </div>
+                        <div class="demo-aside">aside</div>
+                    </div>
+                    <div class="demo-footer">footer</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Div & Span Section -->
+        <section id="divspan" class="card">
+            <h2>9. Elemen Div & Span</h2>
+            <p>Elemen <code>&lt;div&gt;</code> dan <code>&lt;span&gt;</code> adalah container generik untuk styling dan layout.</p>
+            
+            <div class="example">
+                <h3>Contoh:</h3>
+                <div class="code-block">
+                    <pre>&lt;!-- Div: block-level container --&gt;
+&lt;div class="container"&gt;
+    &lt;p&gt;Konten dalam div&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;!-- Span: inline container --&gt;
+&lt;p&gt;Teks dengan &lt;span style="color: red;"&gt;warna merah&lt;/span&gt; di dalamnya.&lt;/p&gt;</pre>
+                </div>
+                <h3>Hasil:</h3>
+                <div class="result">
+                    <div style="background: #e3f2fd; padding: 15px; border-radius: 5px; margin-bottom: 10px;">
+                        <p>Konten dalam div (block-level)</p>
+                    </div>
+                    <p>Teks dengan <span style="color: red; font-weight: bold;">warna merah</span> di dalamnya (inline).</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Belajar HTML | Dibuat untuk pembelajaran</p>
+        <p>Selamat belajar! 🚀</p>
+    </footer>
+</body>
 </html>
